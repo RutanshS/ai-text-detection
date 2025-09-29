@@ -1,0 +1,13 @@
+{"time":"2025-06-12T02:10:25.722419731Z","level":"INFO","msg":"stream: starting","core version":"0.19.9","symlink path":"/kaggle/working/wandb/offline-run-20250612_021025-tsavllfn/logs/debug-core.log"}
+{"time":"2025-06-12T02:10:25.830669739Z","level":"WARN","msg":"GraphQL client is nil, skipping feature loading"}
+{"time":"2025-06-12T02:10:25.831295426Z","level":"INFO","msg":"created new stream","id":"tsavllfn"}
+{"time":"2025-06-12T02:10:25.831323964Z","level":"INFO","msg":"stream: started","id":"tsavllfn"}
+{"time":"2025-06-12T02:10:25.831368184Z","level":"INFO","msg":"writer: Do: started","stream_id":"tsavllfn"}
+{"time":"2025-06-12T02:10:25.831390396Z","level":"INFO","msg":"sender: started","stream_id":"tsavllfn"}
+{"time":"2025-06-12T02:10:25.831451006Z","level":"INFO","msg":"handler: started","stream_id":"tsavllfn"}
+{"time":"2025-06-12T02:10:31.102857778Z","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-06-12T05:15:08.268293122Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-06-12T05:34:25.905907756Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-06-12T05:34:25.907327859Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-06-12T05:34:27.798993873Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-06-12T05:34:27.801011789Z","level":"INFO","msg":"Pausing system monitor"}

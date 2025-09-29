@@ -1,0 +1,10 @@
+{"time":"2025-06-12T02:22:38.121596768Z","level":"INFO","msg":"stream: starting","core version":"0.19.9","symlink path":"/kaggle/working/wandb/offline-run-20250612_022237-rwuerdp9/logs/debug-core.log"}
+{"time":"2025-06-12T02:22:38.330541534Z","level":"WARN","msg":"GraphQL client is nil, skipping feature loading"}
+{"time":"2025-06-12T02:22:38.332051978Z","level":"INFO","msg":"created new stream","id":"rwuerdp9"}
+{"time":"2025-06-12T02:22:38.332089705Z","level":"INFO","msg":"stream: started","id":"rwuerdp9"}
+{"time":"2025-06-12T02:22:38.332144737Z","level":"INFO","msg":"writer: Do: started","stream_id":"rwuerdp9"}
+{"time":"2025-06-12T02:22:38.332183409Z","level":"INFO","msg":"sender: started","stream_id":"rwuerdp9"}
+{"time":"2025-06-12T02:22:38.332243209Z","level":"INFO","msg":"handler: started","stream_id":"rwuerdp9"}
+{"time":"2025-06-12T02:22:43.532470401Z","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-06-12T05:19:07.313360498Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-06-12T05:41:25.321451036Z","level":"INFO","msg":"Resuming system monitor"}

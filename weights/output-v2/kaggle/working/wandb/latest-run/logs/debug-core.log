@@ -1,0 +1,6 @@
+{"time":"2025-06-12T02:22:37.927896465Z","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmppo0y9a9_/port-35.txt","pid":35,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false}
+{"time":"2025-06-12T02:22:37.949663547Z","level":"INFO","msg":"Will exit if parent process dies.","ppid":35}
+{"time":"2025-06-12T02:22:37.949643929Z","level":"INFO","msg":"server is running","addr":{"IP":"127.0.0.1","Port":42705,"Zone":""}}
+{"time":"2025-06-12T02:22:38.100132683Z","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"127.0.0.1:52786"}
+{"time":"2025-06-12T02:22:38.115889893Z","level":"INFO","msg":"handleInformInit: received","streamId":"rwuerdp9","id":"127.0.0.1:52786"}
+{"time":"2025-06-12T02:22:38.332100887Z","level":"INFO","msg":"handleInformInit: stream started","streamId":"rwuerdp9","id":"127.0.0.1:52786"}
